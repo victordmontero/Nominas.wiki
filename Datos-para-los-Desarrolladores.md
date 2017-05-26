@@ -6,8 +6,7 @@ El Repositorio contiene 3 carpetas, cada una con objetivo especifico:
 
 ## Tecnologias que se utilizaran
 - Hibernate
-- Spring MVC
-- Groovy Template Engine
+- Java Server Faces (JSF)
 
 ## Base de datos
-- Oracle PLSQL
+- MySQL
